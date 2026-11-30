@@ -196,5 +196,14 @@
     "world": "siryou",
     "path": "stories/S7.html",
     "size":"std"
+  },
+  {
+    "id": "O1",
+    "title": "自由気ままな白い死神",
+    "date": "2025-07-16",
+    "tags": ["Multi Dimension"],
+    "world": "multi",
+    "path": "stories/O1.html",
+    "size":"tall"
   }
 ]
