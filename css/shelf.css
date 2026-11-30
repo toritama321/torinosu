@@ -114,7 +114,7 @@ body{
 .world-anday .cover    { background: #855081; }
 .world-mm .cover  { background: #444772; }
 .world-siryou .cover  { background: #6d6430; }
-.world-dimension .cover  { background: #e6e6e6; color: rgb(85, 84, 92);}
+.world-dimension .cover  { background: #e6e6e6; color: #36363a;}
 
 /* 空表示 */
 .empty{color:var(--muted);text-align:center;margin:24px 0}
